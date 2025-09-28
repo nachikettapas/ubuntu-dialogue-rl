@@ -1,0 +1,17 @@
+name: ubuntu_rl
+channels:
+  - defaults
+dependencies:
+  - python=3.9
+  - pytorch
+  - torchvision
+  - torchaudio
+  - cudatoolkit=11.3  # match your GPU
+  - transformers
+  - datasets
+  - sentence-transformers
+  - scikit-learn
+  - nltk
+  - spacy
+  - wandb
+  - tensorboard
