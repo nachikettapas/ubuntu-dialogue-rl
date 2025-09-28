@@ -1,0 +1,11 @@
+torch
+torchvision
+torchaudio
+transformers
+datasets
+sentence-transformers
+scikit-learn
+nltk
+spacy
+wandb
+tensorboard
